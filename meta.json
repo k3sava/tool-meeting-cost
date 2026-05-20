@@ -1,0 +1,19 @@
+{
+  "name": "Meeting Cost Meter",
+  "slug": "meeting-cost",
+  "href": "/meeting-cost",
+  "description": "The live cost of this meeting, in real time.",
+  "icon": "💸",
+  "collections": [
+    "everyone"
+  ],
+  "keywords": [
+    "meeting",
+    "cost",
+    "salary",
+    "productivity",
+    "time",
+    "money"
+  ],
+  "faq": []
+}
